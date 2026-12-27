@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Shriti 🎉</title>
+
+  <meta
+    name="description"
+    content="A birthday page for Shriti—five moments from the year we became three."
+  />
+  <meta property="og:title" content="Happy Birthday, Shriti" />
+  <meta
+    property="og:description"
+    content="Five moments from the year we became three."
+  />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --cream: #fff8f0;
+      --berry: #8e2f4b;
+      --berry-dark: #6f223a;
+      --gold: #c89b5a;
+      --ink: #3a2a2a;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(200, 155, 90, 0.18), transparent 30%),
+        radial-gradient(circle at 90% 20%, rgba(142, 47, 75, 0.12), transparent 35%),
+        linear-gradient(180deg, #fff8f0 0%, #fdf1e7 100%);
+    }
+
+    .display {
+      font-family: "DM Serif Display", serif;
+    }
+
+    .soft-card {
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(142, 47, 75, 0.12);
+      box-shadow: 0 24px 70px rgba(92, 52, 35, 0.12);
+      backdrop-filter: blur(14px);
+    }
+
+    .gold-line {
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(200, 155, 90, 0.8),
+        transparent
+      );
+    }
+
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.15rem;
+      background: #f3e5d8;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .photo-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-fallback {
+      display: none;
+      min-height: 220px;
+      padding: 1.5rem;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #8a6d5c;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .fade-up {
+      animation: fadeUp 0.9s ease both;
+    }
+
+    .fade-up-delay {
+      animation: fadeUp 1.1s ease 0.2s both;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen px-4 py-10 sm:py-16">
+  <main class="mx-auto w-full max-w-3xl">
+
+    <!-- Hero -->
+    <header class="text-center fade-up">
+      <p class="mb-4 text-xs font-semibold uppercase tracking-[0.28em] text-[#8e2f4b]">
+        A little page for Shriti
+      </p>
+
+      <h1 class="display text-4xl leading-tight text-[#6f223a] sm:text-6xl">
+        The Year We<br class="sm:hidden" /> Became Three
+      </h1>
+
+      <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-[#6b5550] sm:text-lg">
+        Last year, I wrote to the woman I love. This year, I get to write to
+        the mother of our son—and somehow, I love you even more.
+      </p>
+
+      <div class="mx-auto mt-7 flex max-w-xs items-center gap-3">
+        <div class="gold-line flex-1"></div>
+        <span class="text-lg text-[#c89b5a]">✦</span>
+        <div class="gold-line flex-1"></div>
+      </div>
+    </header>
+
+    <!-- Short birthday note -->
+    <section class="soft-card mt-10 rounded-3xl p-6 sm:p-9 fade-up-delay">
+      <p class="display text-2xl text-[#8e2f4b] sm:text-3xl">
+        Happy Birthday, my love.
+      </p>
+
+      <p class="mt-4 text-base leading-8 text-[#5b4742] sm:text-lg">
+        This year gave us Ved, and it gave me a new way of seeing you. You are
+        still the woman I fell in love with—and now you are also the mother of
+        our son. I hope today reminds you how deeply you are loved.
+      </p>
+    </section>
+
+    <!-- Five photos -->
+    <section class="mt-14">
+      <div class="text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#c89b5a]">
+          Five moments
+        </p>
+        <h2 class="display mt-2 text-3xl text-[#6f223a] sm:text-4xl">
+          From the year we became three
+        </h2>
+      </div>
+
+      <div class="mt-7 grid grid-cols-2 gap-3 sm:gap-4">
+        <!-- Photo 1: large -->
+        <figure class="photo-frame col-span-2 aspect-[4/3]">
+          <img
+            src="photos/photo-1.jpg"
+            alt="Shriti and Ved"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            Add <strong>photos/photo-1.jpg</strong>
+          </div>
+        </figure>
+
+        <!-- Photo 2 -->
+        <figure class="photo-frame aspect-square">
+          <img
+            src="photos/photo-2.jpg"
+            alt="A favourite memory from this year"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            Add <strong>photos/photo-2.jpg</strong>
+          </div>
+        </figure>
+
+        <!-- Photo 3 -->
+        <figure class="photo-frame aspect-square">
+          <img
+            src="photos/photo-3.jpg"
+            alt="A quiet moment together"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            Add <strong>photos/photo-3.jpg</strong>
+          </div>
+        </figure>
+
+        <!-- Photo 4 -->
+        <figure class="photo-frame aspect-square">
+          <img
+            src="photos/photo-4.jpg"
+            alt="A happy memory with Ved"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            Add <strong>photos/photo-4.jpg</strong>
+          </div>
+        </figure>
+
+        <!-- Photo 5 -->
+        <figure class="photo-frame aspect-square">
+          <img
+            src="photos/photo-5.jpg"
+            alt="A memory I never want to forget"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            Add <strong>photos/photo-5.jpg</strong>
+          </div>
+        </figure>
+      </div>
+
+      <p class="mt-5 text-center text-sm italic leading-6 text-[#8a6d5c]">
+        Five photos, and still not enough room for everything this year meant.
+      </p>
+    </section>
+
+    <!-- Birthday wish -->
+    <section class="mt-14 rounded-3xl bg-[#6f223a] p-7 text-center text-white shadow-2xl sm:p-10">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#e9c9a0]">
+        My birthday wish for you
+      </p>
+
+      <h2 class="display mt-3 text-3xl leading-tight sm:text-4xl">
+        More rest. More joy.<br />More of you.
+      </h2>
+
+      <p class="mx-auto mt-5 max-w-xl leading-7 text-[#f7e9dd]">
+        I hope this year gives you space to breathe, dream, and feel like
+        yourself again. I hope you feel celebrated—not only as Ved’s mother, but
+        as Shriti: the woman I love, admire, and choose every single day.
+      </p>
+
+      <button
+        type="button"
+        id="celebrateBtn"
+        class="mt-7 w-full rounded-xl bg-[#e9c9a0] px-6 py-4 font-semibold text-[#5a1d31] shadow-lg transition hover:bg-[#f3d9b9] focus:outline-none focus:ring-4 focus:ring-[#e9c9a0]/40 sm:w-auto"
+      >
+        Tap for your birthday surprise 🎊
+      </button>
+
+      <div id="surprise" class="mt-6 hidden" aria-live="polite">
+        <p class="display text-2xl leading-relaxed text-[#ffe9d2] sm:text-3xl">
+          Happy Birthday, my love. Thank you for giving us Ved, and for making
+          our house a home. I love you more than words can say—today, and in
+          every year still to come.
+        </p>
+      </div>
+
+      <div id="musicBox" class="mt-6 hidden">
+        <p class="mb-2 text-sm text-[#e9c9a0]">This year’s song</p>
+        <audio
+          id="songAudio"
+          controls
+          preload="metadata"
+          class="mx-auto w-full max-w-sm"
+        >
+          <source src="new-song.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </section>
+
+    <footer class="mt-12 text-center">
+      <div class="mx-auto flex max-w-xs items-center gap-3">
+        <div class="gold-line flex-1"></div>
+        <span class="text-[#c89b5a]">♡</span>
+        <div class="gold-line flex-1"></div>
+      </div>
+      <p class="mt-5 text-sm text-[#8a6d5c]">
+        Made with love for Shriti.
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    const celebrateBtn = document.getElementById("celebrateBtn");
+    const surpriseEl = document.getElementById("surprise");
+    const musicBox = document.getElementById("musicBox");
+    const songAudio = document.getElementById("songAudio");
+
+    celebrateBtn.addEventListener("click", () => {
+      surpriseEl.classList.remove("hidden");
+      musicBox.classList.remove("hidden");
+
+      confetti({
+        particleCount: 150,
+        spread: 70,
+        origin: { y: 0.6 },
+        colors: ["#8e2f4b", "#c89b5a", "#f3d9b9", "#ffffff"],
+      });
+
+      setTimeout(() => {
+        confetti({
+          particleCount: 90,
+          spread: 120,
+          origin: { x: 0.1 },
+          colors: ["#8e2f4b", "#c89b5a", "#f3d9b9"],
+        });
+        confetti({
+          particleCount: 90,
+          spread: 120,
+          origin: { x: 0.9 },
+          colors: ["#8e2f4b", "#c89b5a", "#f3d9b9"],
+        });
+      }, 300);
+
+      if (songAudio) {
+        songAudio.currentTime = 0;
+        songAudio.play().catch(() => {
+          // If the browser blocks autoplay, the visible player still works.
+        });
+      }
+    });
+  </script>
+</body>
+</html>
